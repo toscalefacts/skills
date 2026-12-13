@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manu Anguita · Skills para Claude</title>
+<meta name="description" content="Skills y proyectos para tu Claude.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E0F11}
+a{color:#C6F432}a:hover{color:#E2FF7A}
+@keyframes blink{50%{opacity:0}}@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes drift{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-80px,60px) scale(1.15)}}
+@keyframes grid{to{background-position:48px 48px}}@keyframes marq{to{transform:translateX(-50%)}}
+.cur{animation:blink 1s steps(1) infinite}.up{opacity:0;animation:up .8s cubic-bezier(.2,.7,.2,1) forwards}
+.orb{animation:drift 14s ease-in-out infinite;filter:blur(90px);opacity:.35}
+.grid{background-image:radial-gradient(#2E3236 1px,transparent 1px);background-size:48px 48px;animation:grid 6s linear infinite;-webkit-mask-image:radial-gradient(ellipse at 60% 40%,#000 20%,transparent 70%)}
+.marq{animation:marq 28s linear infinite}
+.card{transition:transform .25s,border-color .25s}.card:hover{transform:translateY(-6px);border-color:var(--acc)!important}
+.row .arr{transition:transform .25s}.row:hover .arr{transform:translate(6px,-6px)}.row:hover{background:#131518}
+.btn{transition:transform .2s}.btn:hover{transform:scale(1.04)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
+</style>
+<style>html{scroll-behavior:smooth}</style>
+</head>
+<body>
+<div style="--acc: #C6F432; background: #0E0F11; color: #EDEDED; font-family: Inter, sans-serif; min-height: 100%; position: relative; overflow: hidden">
+<div class="grid" aria-hidden="true" style="position: absolute; top: 0; left: 0; right: 0; height: 900px"></div>
+<div class="orb" aria-hidden="true" style="position: absolute; top: 80px; right: -120px; width: 520px; height: 520px; border-radius: 50%; background: #C6F432"></div>
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px; position: relative">
+
+<nav style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 28px 0">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #EDEDED">~/manu<span class="cur" style="color: #C6F432">_</span></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 15px; line-height: 1">
+<a href="#skills" style="color: #B4B9BE; text-decoration: none">Skills</a>
+<a href="#proyectos" style="color: #B4B9BE; text-decoration: none">Demos</a>
+<a href="#instalar" style="color: #B4B9BE; text-decoration: none">Cómo instalar</a>
+<a href="https://github.com/toscalefacts" style="color: #0E0F11; background: #C6F432; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 600">GitHub</a>
+</div>
+</nav>
+
+<header style="padding: 72px 0 80px; display: flex; flex-direction: column; gap: 24px; max-width: 820px">
+<div class="up" style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #C6F432">// skills y proyectos para tu Claude</div>
+<h1 class="up" style="animation-delay: .12s; margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 64px; line-height: 1.05; font-weight: 700; letter-spacing: -1.5px">Cosas que construyo con Claude. Cógelas y úsalas.</h1>
+<p class="up" style="animation-delay: .24s; margin: 0; font-size: 19px; line-height: 1.6; color: #B4B9BE">Soy Manu. Aquí dejo mis skills, herramientas y proyectos. Todo el código está en GitHub: cotillea, descarga y añádelo a tu Claude.</p>
+<div class="up" style="animation-delay: .36s; display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px">
+<a href="#skills" style="background: #C6F432; color: #0E0F11; padding: 14px 22px; border-radius: 10px; text-decoration: none; font-weight: 600; display: inline-block; font-size: 16px" class="btn">Ver skills</a>
+<a class="btn" href="https://github.com/toscalefacts" style="display: inline-block; border: 1px solid #2E3236; color: #EDEDED; padding: 14px 22px; border-radius: 10px; text-decoration: none; font-weight: 500; font-size: 16px">Mi GitHub</a>
+</div>
+</header>
+
+<div aria-hidden="true" style="border-top: 1px solid #25282C; border-bottom: 1px solid #25282C; overflow: hidden; padding: 16px 0; margin-bottom: 24px">
+<div class="marq" style="display: flex; width: max-content; gap: 40px; font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #9BA1A6; white-space: nowrap">
+<span>Claude</span><span style="color: #C6F432">✦</span><span>Claude Code</span><span style="color: #C6F432">✦</span><span>Skills</span><span style="color: #C6F432">✦</span><span>Telegram</span><span style="color: #C6F432">✦</span><span>Python</span><span style="color: #C6F432">✦</span><span>Demos</span><span style="color: #C6F432">✦</span><span>Claude</span><span style="color: #C6F432">✦</span><span>Claude Code</span><span style="color: #C6F432">✦</span><span>Skills</span><span style="color: #C6F432">✦</span><span>Telegram</span><span style="color: #C6F432">✦</span><span>Python</span><span style="color: #C6F432">✦</span><span>Demos</span><span style="color: #C6F432">✦</span>
+</div>
+</div>
+
+<section id="skills" style="padding: 40px 0; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 36px; font-weight: 700">Skills para Claude</h2>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #9BA1A6">Claude · Claude Code</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px">
+
+<article class="card" style="background: #16181B; border: 1px solid #25282C; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #C6F432">/cartoon-3d-video</div>
+<div style="font-size: 12px; color: #9BA1A6; border: 1px solid #2E3236; border-radius: 99px; padding: 4px 10px">v1.0.0</div>
+</div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700">Cartoon 3D Video</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #B4B9BE; flex-grow: 1">Crea vídeos animados de dibujos para Shorts y YouTube: personajes originales en mundos 2.5D o 3D, con voz, lip-sync, subtítulos, música y efectos.</p>
+
+<a href="cartoon-3d-video.html" style="font-size: 14px; font-weight: 600; color: #C6F432; text-decoration: none">Ver cómo funciona →</a>
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://github.com/toscalefacts/cartoon-3d-video/releases/download/v1.0.0/cartoon-3d-video.skill" style="background: #C6F432; color: #0E0F11; padding: 11px 16px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px">Descargar skill</a>
+<a href="https://github.com/toscalefacts/cartoon-3d-video" style="border: 1px solid #2E3236; color: #EDEDED; padding: 11px 16px; border-radius: 8px; text-decoration: none; font-size: 14px">Ver en GitHub</a>
+</div>
+</article>
+
+<article class="card" style="background: #16181B; border: 1px solid #25282C; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #C6F432">/jarvis</div>
+<div style="font-size: 12px; color: #9BA1A6; border: 1px solid #2E3236; border-radius: 99px; padding: 4px 10px">Pronto</div>
+</div>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700">Jarvis</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #B4B9BE; flex-grow: 1">Mi asistente personal en el PC, con bot de Telegram para usarlo desde el móvil.</p>
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://github.com/toscalefacts" style="border: 1px solid #2E3236; color: #EDEDED; padding: 11px 16px; border-radius: 8px; text-decoration: none; font-size: 14px">Ver en GitHub</a>
+</div>
+</article>
+
+</div>
+</section>
+
+<section id="proyectos" style="padding: 56px 0; display: flex; flex-direction: column; gap: 28px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 36px; font-weight: 700">Demos</h2>
+<div style="display: flex; flex-direction: column; border-top: 1px solid #25282C">
+
+<a class="row" href="https://github.com/toscalefacts" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; transition: background .25s; padding: 24px 0; border-bottom: 1px solid #25282C; text-decoration: none; color: #EDEDED">
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; flex: 0 0 240px">Panel de trading</div>
+<div style="font-size: 15px; line-height: 1.5; color: #B4B9BE; flex: 1 1 360px">Demo de un panel de trading con dinero ficticio: ábrelo y pruébalo.</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9BA1A6">Demo</div>
+<div class="arr" style="font-size: 20px; color: #C6F432">↗</div>
+</a>
+
+</div>
+</section>
+
+<section id="instalar" style="padding: 56px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 36px; font-weight: 700">Cómo instalar una skill</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #B4B9BE">Descarga el archivo .skill y elige dónde usarla.</p>
+</div>
+<div style="background: #16181B; border: 1px solid #25282C; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-weight: 600; font-size: 17px">En Claude (web o app)</div>
+<div style="font-size: 15px; line-height: 1.6; color: #B4B9BE">Ajustes → Capacidades → Skills → Subir skill, y eliges el archivo .skill.</div>
+</div>
+<div style="background: #16181B; border: 1px solid #25282C; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-weight: 600; font-size: 17px">En Claude Code</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; line-height: 1.7; color: #EDEDED; background: #0E0F11; border-radius: 8px; padding: 12px 14px; overflow-x: auto; white-space: pre">/plugin marketplace add
+  toscalefacts/cartoon-3d-video</div>
+</div>
+</section>
+
+<footer style="padding: 40px 0 56px; border-top: 1px solid #25282C; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #9BA1A6">
+<div>Hecho por Manu Anguita con Claude</div>
+<a href="https://github.com/toscalefacts" style="color: #9BA1A6">github.com/toscalefacts</a>
+</footer>
+
+</div>
+</div>
+</body>
+</html>
