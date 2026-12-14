@@ -72,7 +72,7 @@ a{color:#C6F432}a:hover{color:#E2FF7A}
 <h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700">Cartoon 3D Video</h3>
 <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #B4B9BE; flex-grow: 1">Crea vídeos animados de dibujos para Shorts y YouTube: personajes originales en mundos 2.5D o 3D, con voz, lip-sync, subtítulos, música y efectos.</p>
 
-<div style="display: flex; flex-wrap: wrap; gap: 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9BA1A6"><span>⬇ <b data-stat="downloads" style="color: #EDEDED">—</b> descargas</span><span>★ <b data-stat="stars" style="color: #EDEDED">—</b> estrellas</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9BA1A6"><span>👁 <b data-stat="views" style="color: #EDEDED">—</b> visitas</span><span>⬇ <b data-stat="downloads" style="color: #EDEDED">—</b> personas la han descargado</span><span>★ <b data-stat="stars" style="color: #EDEDED">—</b> estrellas</span></div>
 
 <a href="cartoon-3d-video.html" style="font-size: 14px; font-weight: 600; color: #C6F432; text-decoration: none">Ver cómo funciona →</a>
 
@@ -138,6 +138,8 @@ a{color:#C6F432}a:hover{color:#E2FF7A}
 
 </div>
 </div>
-<script>(function(){var R='https://api.github.com/repos/toscalefacts/cartoon-3d-video';function set(k,v){document.querySelectorAll('[data-stat='+k+']').forEach(function(e){e.textContent=v})}fetch(R).then(function(r){return r.json()}).then(function(d){if(typeof d.stargazers_count==='number')set('stars',d.stargazers_count)}).catch(function(){});fetch(R+'/releases').then(function(r){return r.json()}).then(function(rs){if(!Array.isArray(rs))return;var n=0;rs.forEach(function(x){(x.assets||[]).forEach(function(a){n+=a.download_count||0})});set('downloads',n)}).catch(function(){})})();</script>
+<script data-goatcounter="https://toscalefacts.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href$=".skill"]');if(!a||!window.goatcounter||!window.goatcounter.count)return;var m=a.getAttribute('href').match(/([^/]+)\.skill$/);window.goatcounter.count({path:'descarga-'+(m?m[1]:'skill'),title:'Descarga skill',event:true})});</script>
+<script>(function(){function set(k,v){document.querySelectorAll('[data-stat='+k+']').forEach(function(e){e.textContent=v})}function gc(p,k){fetch('https://toscalefacts.goatcounter.com/counter/'+encodeURIComponent(p)+'.json').then(function(r){return r.ok?r.json():{count:'0'}}).then(function(d){set(k,String(d.count).replace(/\s/g,''))}).catch(function(){set(k,'0')})}gc('descarga-cartoon-3d-video','downloads');gc('/skills/cartoon-3d-video.html','views');fetch('https://api.github.com/repos/toscalefacts/cartoon-3d-video').then(function(r){return r.json()}).then(function(d){if(typeof d.stargazers_count==='number')set('stars',d.stargazers_count)}).catch(function(){})})();</script>
 </body>
 </html>
