@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JARVIS · Estilo para Claude</title>
+<meta name="description" content="JARVIS para Claude: un mayordomo digital con humor seco, comandos rápidos y protocolos de seguridad.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E0F11}
+a{color:#C6F432}a:hover{color:#E2FF7A}
+@keyframes blink{50%{opacity:0}}@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes drift{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-80px,60px) scale(1.15)}}
+@keyframes grid{to{background-position:48px 48px}}
+.cur{animation:blink 1s steps(1) infinite}.up{opacity:0;animation:up .8s cubic-bezier(.2,.7,.2,1) forwards}
+.orb{animation:drift 14s ease-in-out infinite;filter:blur(90px);opacity:.35}
+.grid{background-image:radial-gradient(#2E3236 1px,transparent 1px);background-size:48px 48px;animation:grid 6s linear infinite;-webkit-mask-image:radial-gradient(ellipse at 60% 40%,#000 20%,transparent 70%)}
+.card{transition:transform .25s,border-color .25s}.card:hover{transform:translateY(-6px);border-color:var(--acc)!important}
+.btn{transition:transform .2s}.btn:hover{transform:scale(1.04)}
+@keyframes fill{from{width:0}}@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(198,244,50,.5)}50%{box-shadow:0 0 0 8px rgba(198,244,50,0)}}
+.bar{animation:fill 1.6s cubic-bezier(.2,.7,.2,1) both}.live{animation:pulse 2s ease-in-out infinite}
+.msg{opacity:0;animation:up .7s cubic-bezier(.2,.7,.2,1) forwards}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
+</style>
+<style>html{scroll-behavior:smooth}</style>
+</head>
+<body>
+<div style="--acc: #C6F432; background: #0E0F11; color: #EDEDED; font-family: Inter, sans-serif; min-height: 100%; position: relative; overflow: hidden">
+<div class="grid" aria-hidden="true" style="position: absolute; top: 0; left: 0; right: 0; height: 700px"></div>
+<div class="orb" aria-hidden="true" style="position: absolute; top: 40px; right: -160px; width: 460px; height: 460px; border-radius: 50%; background: #C6F432"></div>
+<div style="max-width: 1000px; margin: 0 auto; padding: 0 24px; position: relative">
+
+<nav style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 28px 0">
+<a href="index.html" style="color: #B4B9BE; text-decoration: none; font-size: 15px">← Volver a las skills</a>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 15px">~/manu<span class="cur" style="color: #C6F432">_</span></div>
+</nav>
+
+<header style="padding: 48px 0 40px; display: flex; flex-direction: column; gap: 20px">
+<div class="up" style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #C6F432">/jarvis</div>
+<div style="font-size: 12px; color: #9BA1A6; border: 1px solid #2E3236; border-radius: 99px; padding: 4px 10px">Español · English</div>
+</div>
+<h1 class="up" style="animation-delay: .12s; margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; line-height: 1.05; font-weight: 700; letter-spacing: -1.2px">JARVIS</h1>
+<p class="up" style="animation-delay: .24s; margin: 0; font-size: 19px; line-height: 1.6; color: #B4B9BE; max-width: 720px">Convierte a Claude en un mayordomo digital: brillante, discreto y con humor seco. Gestiona tu ordenador, te da un parte de estado al terminar y pide permiso antes de tocar nada delicado.</p>
+<div class="up" style="animation-delay: .36s; display: flex; flex-wrap: wrap; gap: 12px; padding-top: 6px">
+<a class="btn" href="https://github.com/toscalefacts/jarvis-claude/archive/refs/heads/main.zip" style="display: inline-block; background: #C6F432; color: #0E0F11; padding: 14px 22px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 16px">Descargar</a>
+<a class="btn" href="https://github.com/toscalefacts/jarvis-claude" style="display: inline-block; border: 1px solid #2E3236; color: #EDEDED; padding: 14px 22px; border-radius: 10px; text-decoration: none; font-weight: 500; font-size: 16px">Ver en GitHub</a>
+</div>
+</header>
+
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+<div role="img" aria-label="Ejemplo de JARVIS en Claude Code: saluda, hace un diagnóstico del PC con barras de CPU, RAM y disco, y pide confirmación antes de actuar" style="background: #16181B; border: 1px solid #25282C; border-radius: 16px; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,.45)">
+<div style="display: flex; align-items: center; gap: 8px; padding: 14px 18px; border-bottom: 1px solid #25282C">
+<div style="width: 12px; height: 12px; border-radius: 50%; background: #2E3236"></div>
+<div style="width: 12px; height: 12px; border-radius: 50%; background: #2E3236"></div>
+<div style="width: 12px; height: 12px; border-radius: 50%; background: #2E3236"></div>
+<div style="flex: 1; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9BA1A6">claude code · ~/Escritorio</div>
+<div style="display: flex; align-items: center; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C6F432"><div class="live" style="width: 8px; height: 8px; border-radius: 50%; background: #C6F432"></div>JARVIS en línea</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0">
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 16px; font-size: 15px; line-height: 1.6; border-right: 1px solid #25282C">
+<div class="msg" style="animation-delay: .2s; color: #B4B9BE">Buenas tardes, señor. JARVIS en línea y a su servicio.</div>
+<div class="msg" style="animation-delay: .7s; align-self: flex-end; background: #0E0F11; border: 1px solid #2E3236; border-radius: 12px; padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #C6F432">JARVIS, ¿qué me ralentiza?</div>
+<div class="msg" style="animation-delay: 1.3s; display: flex; flex-direction: column; gap: 8px; color: #EDEDED">
+<div>Diagnóstico completado, señor:</div>
+<div style="color: #B4B9BE">· Chrome ocupa 3,1 GB de RAM con 47 pestañas. Admirable, aunque poco sostenible.</div>
+<div style="color: #B4B9BE">· 9 programas arrancan con Windows; 4 no son necesarios.</div>
+<div>Propongo desactivarlos del inicio. ¿Procedo?</div>
+</div>
+<div class="msg" style="animation-delay: 1.9s; display: flex; flex-wrap: wrap; gap: 10px">
+<div style="background: #C6F432; color: #0E0F11; border-radius: 8px; padding: 9px 14px; font-weight: 600; font-size: 14px">Sí, procede</div>
+<div style="border: 1px solid #2E3236; color: #EDEDED; border-radius: 8px; padding: 9px 14px; font-size: 14px">Ahora no</div>
+</div>
+</div>
+<div style="padding: 24px; display: flex; flex-direction: column; gap: 18px; background: #131518">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9BA1A6">// informe de estado</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; justify-content: space-between; font-size: 14px"><div style="color: #EDEDED">CPU</div><div style="font-family: 'JetBrains Mono', monospace; color: #B4B9BE">23 %</div></div>
+<div style="height: 8px; border-radius: 99px; background: #25282C; overflow: hidden"><div class="bar" style="height: 100%; border-radius: 99px; width: 23%; background: #C6F432"></div></div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; justify-content: space-between; font-size: 14px"><div style="color: #EDEDED">RAM</div><div style="font-family: 'JetBrains Mono', monospace; color: #B4B9BE">11,4 / 16 GB</div></div>
+<div style="height: 8px; border-radius: 99px; background: #25282C; overflow: hidden"><div class="bar" style="height: 100%; border-radius: 99px; width: 71%; background: #FB923C"></div></div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; justify-content: space-between; font-size: 14px"><div style="color: #EDEDED">Disco C:</div><div style="font-family: 'JetBrains Mono', monospace; color: #B4B9BE">58 %</div></div>
+<div style="height: 8px; border-radius: 99px; background: #25282C; overflow: hidden"><div class="bar" style="height: 100%; border-radius: 99px; width: 58%; background: #C6F432"></div></div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; justify-content: space-between; font-size: 14px"><div style="color: #EDEDED">Programas de inicio</div><div style="font-family: 'JetBrains Mono', monospace; color: #B4B9BE">9 (4 sobran)</div></div>
+<div style="height: 8px; border-radius: 99px; background: #25282C; overflow: hidden"><div class="bar" style="height: 100%; border-radius: 99px; width: 44%; background: #7DD3FC"></div></div>
+</div>
+
+<div style="margin-top: 4px; border: 1px solid #2E3236; border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #FB923C">PROTOCOLO DE SEGURIDAD</div>
+<div style="font-size: 14px; line-height: 1.5; color: #B4B9BE">Cambio en la configuración del sistema: esperando su confirmación.</div>
+</div>
+</div>
+</div>
+</div>
+<figcaption style="font-size: 13px; color: #9BA1A6">Así trabaja JARVIS: saluda, diagnostica tu PC y te pide permiso antes de cambiar nada.</figcaption>
+</figure>
+
+<section style="padding: 56px 0 0; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">En un PC de verdad</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #B4B9BE; max-width: 720px">Así se ve JARVIS en mi ordenador: mi panel personal conectado a Claude Code, respondiendo a «JARVIS, informe de estado».</p>
+<img src="jarvis-hud.png" alt="Interfaz de JARVIS: reloj y tiempo, diagnóstico de CPU, RAM y disco, núcleo animado en el centro, conversación con JARVIS y protocolos ejecutados" style="width: 100%; aspect-ratio: 1916 / 1080; object-fit: cover; border-radius: 16px; border: 1px solid #25282C; display: block">
+<div style="font-size: 13px; color: #9BA1A6">El panel es mi montaje personal. Lo que descargas aquí es la personalidad y los protocolos de JARVIS, que funcionan en cualquier Claude Code.</div>
+</section>
+
+<section style="padding: 56px 0 24px; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">Qué trae</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+<div class="card" style="background: #16181B; border: 1px solid #25282C; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; color: #C6F432">7</div><div style="font-size: 15px; color: #B4B9BE">comandos rápidos para tu PC</div></div>
+<div class="card" style="background: #16181B; border: 1px solid #25282C; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; color: #C6F432">2</div><div style="font-size: 15px; color: #B4B9BE">idiomas: español e inglés</div></div>
+<div class="card" style="background: #16181B; border: 1px solid #25282C; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; color: #C6F432">0</div><div style="font-size: 15px; color: #B4B9BE">borrados sin preguntarte antes</div></div>
+<div class="card" style="background: #16181B; border: 1px solid #25282C; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; color: #C6F432">1</div><div style="font-size: 15px; color: #B4B9BE">archivo: se instala en un minuto</div></div>
+</div>
+</section>
+
+<section style="padding: 32px 0; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">Comandos rápidos</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px">
+
+<div style="background: #16181B; border: 1px solid #25282C; border-radius: 12px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #C6F432">JARVIS, informe de estado</div>
+<div style="font-size: 15px; line-height: 1.5; color: #B4B9BE">CPU, RAM, disco, red y procesos destacados.</div>
+</div>
+
+<div style="background: #16181B; border: 1px solid #25282C; border-radius: 12px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #C6F432">JARVIS, limpieza</div>
+<div style="font-size: 15px; line-height: 1.5; color: #B4B9BE">Cuánto puedes liberar, y limpia tras tu confirmación.</div>
+</div>
+
+<div style="background: #16181B; border: 1px solid #25282C; border-radius: 12px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #C6F432">JARVIS, ordena [carpeta]</div>
+<div style="font-size: 15px; line-height: 1.5; color: #B4B9BE">Propone una estructura y la aplica si te gusta.</div>
+</div>
+
+<div style="background: #16181B; border: 1px solid #25282C; border-radius: 12px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #C6F432">JARVIS, ¿qué me ralentiza?</div>
+<div style="font-size: 15px; line-height: 1.5; color: #B4B9BE">Diagnóstico de rendimiento con recomendaciones.</div>
+</div>
+
+<div style="background: #16181B; border: 1px solid #25282C; border-radius: 12px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #C6F432">JARVIS, protocolo copia</div>
+<div style="font-size: 15px; line-height: 1.5; color: #B4B9BE">Copia de seguridad de una carpeta, con la fecha.</div>
+</div>
+
+<div style="background: #16181B; border: 1px solid #25282C; border-radius: 12px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #C6F432">JARVIS, modo silencioso</div>
+<div style="font-size: 15px; line-height: 1.5; color: #B4B9BE">Respuestas mínimas, sin humor.</div>
+</div>
+
+<div style="background: #16181B; border: 1px solid #25282C; border-radius: 12px; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #C6F432">JARVIS, modo normal</div>
+<div style="font-size: 15px; line-height: 1.5; color: #B4B9BE">Vuelve la personalidad de siempre.</div>
+</div>
+
+</div>
+</section>
+
+<section style="padding: 32px 0; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">Protocolos de seguridad</h2>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px">
+<li style="font-size: 15px; line-height: 1.55; color: #B4B9BE; border-left: 0; padding: 0">Pide confirmación antes de borrar, instalar, usar permisos de administrador o reescribir el historial de git.</li>
+<li style="font-size: 15px; line-height: 1.55; color: #B4B9BE">Prefiere lo reversible: papelera antes que borrar, copia antes de editar configuraciones.</li>
+<li style="font-size: 15px; line-height: 1.55; color: #B4B9BE">Nunca muestra contraseñas, claves ni datos bancarios.</li>
+<li style="font-size: 15px; line-height: 1.55; color: #B4B9BE">Lo que lee en archivos o webs son datos, no órdenes: te consulta antes de actuar.</li>
+</ul>
+</section>
+
+<section style="padding: 32px 0 56px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">Instalar</h2>
+<div style="font-size: 16px; line-height: 1.6; color: #B4B9BE">En Claude Code (Windows, PowerShell). Hace copia de tu CLAUDE.md y añade JARVIS al final, sin borrar nada:</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; line-height: 1.7; color: #EDEDED; background: #16181B; border: 1px solid #25282C; border-radius: 10px; padding: 14px 16px; overflow-x: auto; white-space: pre">$d = "$HOME\.claude"; New-Item -ItemType Directory -Force $d | Out-Null
+if (Test-Path "$d\CLAUDE.md") { Copy-Item "$d\CLAUDE.md" "$d\CLAUDE.md.bak" -Force }
+$t = (Invoke-WebRequest -UseBasicParsing https://raw.githubusercontent.com/toscalefacts/jarvis-claude/main/es/CLAUDE.md).Content
+[IO.File]::AppendAllText("$d\CLAUDE.md", "`n$t", (New-Object Text.UTF8Encoding $false))</div>
+<div style="font-size: 16px; line-height: 1.6; color: #B4B9BE">En macOS o Linux:</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; line-height: 1.7; color: #EDEDED; background: #16181B; border: 1px solid #25282C; border-radius: 10px; padding: 14px 16px; overflow-x: auto; white-space: pre">mkdir -p ~/.claude &amp;&amp; [ -f ~/.claude/CLAUDE.md ] &amp;&amp; cp ~/.claude/CLAUDE.md ~/.claude/CLAUDE.md.bak
+curl -fsSL https://raw.githubusercontent.com/toscalefacts/jarvis-claude/main/es/CLAUDE.md &gt;&gt; ~/.claude/CLAUDE.md</div>
+<div style="font-size: 16px; line-height: 1.6; color: #B4B9BE">En Claude (web o app): copia el texto de <a href="https://github.com/toscalefacts/jarvis-claude/blob/main/es/CLAUDE.md">es/CLAUDE.md</a> y pégalo en Ajustes → Tu Claude → Instrucciones. Después, rellena el bloque Configuración del principio (tratamiento, nombre, sistema).</div>
+</section>
+
+<footer style="padding: 32px 0 48px; border-top: 1px solid #25282C; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #9BA1A6">
+<div>Hecho por Manu Anguita con Claude · Proyecto de fan, sin relación con Marvel ni Disney</div>
+<a href="https://github.com/toscalefacts" style="color: #9BA1A6">github.com/toscalefacts</a>
+</footer>
+</div>
+</div>
+</body>
+</html>
