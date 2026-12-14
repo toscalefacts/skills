@@ -48,6 +48,12 @@ a{color:#C6F432}a:hover{color:#E2FF7A}
 </div>
 </header>
 
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 32px">
+<div class="card" style="background: #16181B; border: 1px solid #25282C; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; color: #C6F432" data-stat="downloads">—</div><div style="font-size: 15px; color: #B4B9BE">descargas</div></div>
+<div class="card" style="background: #16181B; border: 1px solid #25282C; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 6px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; color: #C6F432" data-stat="stars">—</div><div style="font-size: 15px; color: #B4B9BE">estrellas en GitHub</div></div>
+<a class="card" href="https://github.com/toscalefacts/cartoon-3d-video" style="background: #16181B; border: 1px solid #25282C; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; justify-content: center; gap: 6px; text-decoration: none; color: #EDEDED"><div style="font-size: 26px">☆</div><div style="font-size: 15px; font-weight: 600">¿Te gusta? Dale una estrella en GitHub →</div></a>
+</div>
+
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
 <figure style="margin: 0; flex: 0 1 300px; display: flex; flex-direction: column; gap: 10px">
 <img src="https://raw.githubusercontent.com/toscalefacts/cartoon-3d-video/main/docs/preview.gif" alt="Short de ejemplo: ¿se ve la Gran Muralla desde el espacio?" style="width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 16px; border: 1px solid #25282C; display: block">
@@ -91,5 +97,6 @@ a{color:#C6F432}a:hover{color:#E2FF7A}
 </footer>
 </div>
 </div>
+<script>(function(){var R='https://api.github.com/repos/toscalefacts/cartoon-3d-video';function set(k,v){document.querySelectorAll('[data-stat='+k+']').forEach(function(e){e.textContent=v})}fetch(R).then(function(r){return r.json()}).then(function(d){if(typeof d.stargazers_count==='number')set('stars',d.stargazers_count)}).catch(function(){});fetch(R+'/releases').then(function(r){return r.json()}).then(function(rs){if(!Array.isArray(rs))return;var n=0;rs.forEach(function(x){(x.assets||[]).forEach(function(a){n+=a.download_count||0})});set('downloads',n)}).catch(function(){})})();</script>
 </body>
 </html>
